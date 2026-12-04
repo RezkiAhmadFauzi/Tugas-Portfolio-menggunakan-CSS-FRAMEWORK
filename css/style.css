@@ -1,0 +1,29 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.home-img {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.about-img {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.portfolio-img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
